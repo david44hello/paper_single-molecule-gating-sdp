@@ -1,0 +1,54 @@
+paper_claim	paper_lines	lean_declaration	scope_class	scope_notes
+Section 1, introduction and summary of results	62-84		NOT COUNTED	Motivation and an overview of Section 2; each result is mapped below.
+Section 2.1 setup and Definition 2.1: symmetry of S, gateway rank, strictly negative blocks, boundary fluxes, flux J > 0	91-106	GatingSDP.ReversibleCTMC.def_2_1	PROVED	rank Q_OC = rank Q_CO = rank S_OC <= min(N_O, N_C); S_OO and S_CC negative definite; u_O, u_C and the four expressions for J.
+Section 2.1, entry distribution and exit-rate vector of open dwells	106		not formalized	Identification of matrix formulas with trajectory probabilities; rests on the standard aggregated-Markov dwell formulas (Colquhoun and Hawkes); not formalized here.
+Theorem 2.2(1), open-dwell density is a normalized completely monotone mixture	114-118	GatingSDP.ReversibleCTMC.thm_2_2_1_open	PROVED	f_O is defined by its printed matrix formula; rates are the negated eigenvalues of S_OO; normalization sum w/lambda = 1.
+Theorem 2.2(1), closed-dwell density is a normalized completely monotone mixture	132	GatingSDP.ReversibleCTMC.thm_2_2_1_closed	PROVED	f_C is defined by its printed matrix formula; the mixture statement of 2.2(1) for closed dwells.
+Theorem 2.2(2), left truncation	119	GatingSDP.ReversibleCTMC.thm_2_2_2	PROVED	Survival is the integral of f_O; tilted weights stay nonnegative and normalized.
+Theorem 2.2(3), bin probabilities as integrals of a(lambda)	120-124	GatingSDP.ReversibleCTMC.thm_2_2_3_bins	PROVED	Finite bins and the tail bin.
+Theorem 2.2(3), outer Farkas certificate	125	GatingSDP.ReversibleCTMC.thm_2_2_3_farkas	PROVED	
+Theorem 2.2(3), equal-width bins reduce to the polynomial P_y	125-129	GatingSDP.ReversibleCTMC.thm_2_2_3_poly	PROVED	
+Theorem 2.2(3), certification of P_y >= 0 by derivative roots and Bernstein bases	130		NOT COUNTED	A computational method.
+Theorem 2.3(1), stroboscopic chain: stochastic, reversible, M symmetric, 0 < M <= I, strict block bounds	143	GatingSDP.ReversibleCTMC.thm_2_3_1	PROVED	Also P = Pi^{-1/2} M Pi^{1/2}.
+Theorem 2.3(1), irreducibility of P	143	GatingSDP.ReversibleCTMC.thm_2_3_1_irreducible	PROVED	Every entry of e^{Qh} is positive.
+Theorem 2.3(2), discrete run law is a normalized geometric mixture on (0,1); conditioning on N >= n0	144-148	GatingSDP.ReversibleCTMC.thm_2_3_2	PROVED	p_O(n) is defined by its printed matrix formula.
+Theorem 2.3(3), necessity of the truncated Hausdorff LMIs	149-159	GatingSDP.thm_2_3_3_necessity	PROVED	For every finite measure carried by [0,1], all orders d.
+Theorem 2.3(3), the chain's conditional sequence lies in the cone	149-159	GatingSDP.ReversibleCTMC.thm_2_3_3_chain	PROVED	
+Theorem 2.3(3), sufficiency of the LMIs (the classical converse)	149		not formalized	The classical truncated Hausdorff moment theorem on [0,1] (Krein and Nudel'man 1977; Schmuedgen 2017, Theorems 3.1-3.2); no Lean statement uses it.
+Theorem 2.3(3), outer boundary example m0 = m1 = 0.1	160	GatingSDP.thm_2_3_3_outer_example	PROVED	Stated for d <= 9 for the mass bound (the sum of the first d+1 terms exceeds 1 from d = 10 on).
+Theorem 2.3(4), soundness of the polynomial Farkas certificate	161	GatingSDP.thm_2_3_4_sound	PROVED	
+Theorem 2.3(4), convexity, Slater interior, strong duality and the minimum over the ellipsoid	161		not formalized	Convex duality and attainment of the minimum for this program are not formalized; only soundness of the polynomial certificate is a Lean statement.
+Theorem 2.4(1), Schur covariance identity, positivity and rank drop	175-179	GatingSDP.ReversibleCTMC.thm_2_4_1	PROVED	Stated in the equal square-root-free form J^{-1} V(K - K a a^T K / J)V^T with K = S_OC(-S_CC)^{-1}S_CO = B B^T.
+Theorem 2.4(1), probe mean equals the Laplace integral of f_O	175	GatingSDP.ReversibleCTMC.thm_2_4_1_mean_laplace	PROVED	
+Theorem 2.4(1) proof, Gram matrix equals the integral against the open-closed-open density	200-206	GatingSDP.ReversibleCTMC.thm_2_4_1_gram_laplace	PROVED	The open-closed-open density is defined by its printed matrix formula.
+Theorem 2.4(2), unconditional masking	180-182	GatingSDP.ReversibleCTMC.thm_2_4_2_masked	PROVED	
+Theorem 2.4(2), masked mean and Gram as integrals	180-182	GatingSDP.ReversibleCTMC.thm_2_4_2_masked_laplace	PROVED	
+Theorem 2.4(2), joint conditioning: p >= P(T >= t0)^2, centered form, positivity, rank	183	GatingSDP.ReversibleCTMC.thm_2_4_2_joint	PROVED	
+Theorem 2.4(3), finite-sampling discrete analog	185-190	GatingSDP.ReversibleCTMC.thm_2_4_3	PROVED	Also r_gw^DT = rank P_OC <= min(N_O, N_C).
+Theorem 2.4(4), box-truncated selection	191-195	GatingSDP.ReversibleCTMC.thm_2_4_4	PROVED	K_{L_C} >= 0; for positive box probability p_box > 0: centered form, positivity, rank; square-root-free form of K^{1/2} P K^{1/2}.
+Theorem 2.4(4), sampling under an independently fixed horizon; paired-dwell box symmetry	191-195		not formalized	Trajectory sampling statements.
+Theorem 2.5(1), transpose symmetry of cross Grams and covariances	217	GatingSDP.ReversibleCTMC.thm_2_5_1_symm	PROVED	Continuous and discrete time, from the printed formulas.
+Theorem 2.5(1), cross-covariance rank	217	GatingSDP.ReversibleCTMC.thm_2_5_1_rank	PROVED	
+Theorem 2.5(1), one-way implications	217	GatingSDP.ReversibleCTMC.thm_2_5_1_oneway	PROVED	Also covers the k = 1 exclusion of Theorem 2.5(3): C_OO nonzero forces r_gw >= 2.
+Theorem 2.5(1), the converse fails: symmetric 4-state cycle	217	GatingSDP.ReversibleCTMC.thm_2_5_1_cycle	PROVED	
+Theorem 2.5(2), validity of the PSD dual witness on reversible chains	218	GatingSDP.ReversibleCTMC.thm_2_5_2	PROVED	
+Theorem 2.5(2), ellipsoid program and its statistical threshold	218		not formalized	Statistical method.
+Theorem 2.5(3), compression of a low-rank PSD matrix is singular	219	GatingSDP.thm_2_5_3_compress	PROVED	
+Theorem 2.5(3), compressed positive-definiteness certifies gateway rank	219	GatingSDP.ReversibleCTMC.thm_2_5_3_certificate	PROVED	
+Theorem 2.5(3), k = 2 angle sweep over the ellipsoid	219-224		not formalized	Optimization over the confidence ellipsoid.
+Theorem 2.6(1), 1 + rank C_OO^DT <= r_gw^DT <= min(N_O, N_C)	236	GatingSDP.ReversibleCTMC.thm_2_6_1	PROVED	
+Theorem 2.6(2), small-step O(h^4) and O(h^6) bounds	237-242	GatingSDP.ReversibleCTMC.thm_2_6_2	PROVED	Entrywise big-O as h -> 0+.
+Theorem 2.7, explicit rational gateway-blindness twins	258-264	GatingSDP.thm_2_7	PROVED	
+Corollary 2.8(1), pooled cones under static heterogeneity	269-274	GatingSDP.cor_2_8_1	PROVED	Finite mixtures: continuous-time centered covariance positivity and decomposition, cross Gram transpose symmetry, and discrete Hausdorff moment inequalities.
+Corollary 2.8(2), pooling can add rank	275	GatingSDP.cor_2_8_2	PROVED	A witness with two molecules of gateway rank 1.
+Corollary 2.8(2), estimation advice (within-molecule centering, meta-tests)	275		NOT COUNTED	Methodological advice.
+Theorem 2.9(1), detailed balance of the blocked chain iff unblocking rates proportional to open occupancies	285	GatingSDP.ReversibleCTMC.thm_2_9_1	PROVED	For any real unblocking rates.
+Theorem 2.9(2), spectral shift, tilted complete monotonicity, flux, mean-dwell decrease	286-290	GatingSDP.ReversibleCTMC.thm_2_9_2	PROVED	
+Theorem 2.9(2), mean open dwell equals pi_O^tot / J	288	GatingSDP.ReversibleCTMC.thm_2_9_2_mean	PROVED	
+Theorem 2.9(3), rank-1 gateway update and preserved zero covariance	291	GatingSDP.ReversibleCTMC.thm_2_9_3	PROVED	
+Theorem 2.9(3), a uniform blocker can raise r_gw from 1 to 2	291	GatingSDP.thm_2_9_3_raise	PROVED	
+Remark 2.10, median counterexample	295-298		not formalized	A numerical example.
+Proposition 2.11, flux limit J_DT -> pi_O^tot pi_C^tot	302	GatingSDP.ReversibleCTMC.prop_2_11_flux_limit	PROVED	
+Proposition 2.11, asymptotic signal-to-noise and recording-time scaling	300-302		not formalized	Rests on a central limit theorem; statistical design approximation.
+Sections 3-5, computational methods, calibration and experimental audits	306-556		NOT COUNTED	Numerical runs and data analysis.
+Section 6, discussion, limitations and open questions	558-571		NOT COUNTED	Open problems are outside the proved scope.
