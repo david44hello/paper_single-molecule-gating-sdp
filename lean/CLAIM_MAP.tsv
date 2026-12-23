@@ -1,0 +1,57 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Section 2.1, the stationary process exists	Section 2.1	GatingSDP.process_exists	PROVED	For every finite irreducible chain with detailed balance and at least one open and one closed state. With right-continuous paths, for times from 0 on.	yes
+Theorem 2.2, the dwell densities are those of the process	Section 2.2	GatingSDP.theorem_2_2_density	PROVED	As limits: given an opening between s and s + h, for h to 0. Open and closed dwells.	yes
+Theorem 2.2 (1), completely monotone mixture	Section 2.2	GatingSDP.theorem_2_2_1	PROVED	With the printed weights and the normalization, for open and for closed dwells.	yes
+Theorem 2.2 (2), (3), left truncation and bin probabilities	Section 2.2	GatingSDP.theorem_2_2_2	PROVED	For t_0 >= 0, for open and for closed dwells.	yes
+Theorem 2.2 (3), dual certificate and the polynomial for bins of equal width	Section 2.2	GatingSDP.theorem_2_2_3	PROVED	If the inequality holds for all lambda > 0. The tail bin starts at t_0 + N Delta. For open and for closed dwells.	yes
+Theorem 2.2 (3), check of the polynomial without a grid	Section 2.2	GatingSDP.theorem_2_2_3_check	PROVED	By the values at 0, at 1 and at the roots of the derivative (necessary and sufficient), or by nonnegative Bernstein coefficients (sufficient).	yes
+Theorem 2.3 (1), the matrices P and M of the frames	Section 2.2	GatingSDP.theorem_2_3_1	PROVED	For every step h > 0. The irreducibility is stated as positive entries of P.	yes
+Theorem 2.3 (2), law of an open run of frames	Section 2.2	GatingSDP.theorem_2_3_2	PROVED	For every step h > 0, as conditional probabilities of the process, also given N >= n_0 for n_0 >= 1.	yes
+Theorem 2.3 (3), the run sequence lies in the moment cone	Section 2.2	GatingSDP.theorem_2_3_3_chain	PROVED	For every step h > 0, every cutoff n_0 >= 1 and every order.	yes
+Theorem 2.3 (3), truncated Hausdorff moment theorem	Section 2.2	GatingSDP.theorem_2_3_3	PROVED	Both directions, for every order. Proved, not cited.	yes
+Theorem 2.3 (3) and its proof, boundary example and need for the localizing matrix	Section 2.2	GatingSDP.theorem_2_3_3_outer	PROVED	The sequence 1/10 and the moments (1, 0.5, 0.9).	yes
+Theorem 2.3 (4), the program over the moment cone	Section 2.2	GatingSDP.theorem_2_3_4_program	PROVED	For a positive definite covariance matrix. Convexity, interior point, minimum if m_0 is observed or has an upper bound R >= 0, and an example without m_0 where the infimum is not attained.	yes
+Theorem 2.3 (4), duality and the separating polynomial	Section 2.2	GatingSDP.theorem_2_3_4_duality	PROVED	For a positive definite covariance matrix, and for z_HH > z >= 0 in the second part.	yes
+Theorem 2.4, joint density of an open, a closed and an open dwell	Section 2.3	GatingSDP.theorem_2_4_density	PROVED	As a limit of probabilities of the process, with windows of length delta, for h and delta to 0.	yes
+Theorem 2.4 (1), (2), covariance of two successive open dwells, with masking	Section 2.3	GatingSDP.theorem_2_4_1	PROVED	For rates s_a >= 0 and cutoffs t_0 >= 0. The covariance is an integral against the joint density.	yes
+Theorem 2.4 (2), joint conditioning	Section 2.3	GatingSDP.theorem_2_4_2	PROVED	For rates s_a >= 0 and cutoffs t_0 >= 0. With two cases of equality: r_gw = 1, or one exit rate for all open states.	yes
+Theorem 2.4 (3), covariance of two successive open runs of frames	Section 2.3	GatingSDP.theorem_2_4_3	PROVED	For every step h > 0, n_0 >= 1 and 0 < z_a <= 1, as covariance of the process.	yes
+Theorem 2.4 (4), the box is decided inside the recording	Section 2.3	GatingSDP.theorem_2_4_4_observed	PROVED	For entries with t_start + 2 L_O + L_C < T, and with t_start + L_O + L_C < T for pairs. For every two records that agree, open or closed, on the frames of the recording.	yes
+Theorem 2.4 (4), covariance in the box	Section 2.3	GatingSDP.theorem_2_4_4_box	PROVED	For caps L_O, L_C >= 1. The box probability is positive.	yes
+Theorem 2.4 (4), the pooled sampler of a recording	Section 2.3	GatingSDP.theorem_2_4_4_pooled	PROVED	For caps >= 1 and T > 1 + 2 L_O + L_C. As ratio of the expected total and the expected number of kept events.	yes
+Theorem 2.4 (4), symmetry of the box means	Section 2.3	GatingSDP.theorem_2_4_4_symm	PROVED	For caps >= 1. For pairs of runs and inside the box of triples.	yes
+Theorem 2.4 (4), all complete triples give a negative covariance	Section 2.3	GatingSDP.theorem_2_4_4_naive	PROVED	For every chain with one open and one closed state, a recording of six frames and one probe 0 < z < 1.	yes
+Theorem 2.5 (1), the other joint densities	Section 2.3	GatingSDP.theorem_2_5_density	PROVED	Open and closed, closed and open, and closed, open, closed. As limits of probabilities of the process.	yes
+Theorem 2.5 (1), symmetry, rank and one-way implications in continuous time	Section 2.3	GatingSDP.theorem_2_5_1	PROVED	For rates >= 0.	yes
+Theorem 2.5 (1), symmetry and rank for the frames	Section 2.3	GatingSDP.theorem_2_5_1_frames	PROVED	For every step h > 0. The open run has a cutoff n_0 >= 1, the closed run has none.	yes
+Theorem 2.5 (1), the converse fails for the 4-state cycle	Section 2.3	GatingSDP.theorem_2_5_1_cycle	PROVED	For all rates s_a >= 0.	yes
+Theorem 2.5 (2), program over positive semidefinite matrices and dual witness	Section 2.3	GatingSDP.theorem_2_5_2	PROVED	For a positive definite covariance matrix and a symmetric estimate, and for z_PSD > z >= 0 in the last part.	yes
+Theorem 2.5 (3), compression over the whole ellipsoid	Section 2.3	GatingSDP.theorem_2_5_3	PROVED	For a positive definite covariance matrix, a symmetric estimate, z >= 0 and k >= 1 orthonormal columns.	yes
+Theorem 2.5 (3), lower bound for the gateway rank	Section 2.3	GatingSDP.theorem_2_5_3_gateway	PROVED	If the confidence set contains the covariance of the chain. In continuous time for r_gw, for the frames for rank P_OC and min(N_O, N_C).	yes
+Theorem 2.5 (3), angle sweep for k = 2	Section 2.3	GatingSDP.theorem_2_5_3_sweep	PROVED	For a positive definite covariance matrix and a symmetric estimate. With the case of a constant ratio.	yes
+Theorems 2.3 (4) and 2.5 (2), (3), level of the tests (added)	Section 2.2 and 2.3	GatingSDP.tests_level	PROVED	Not printed in the paper. For z >= 0, positive definite covariance matrices and symmetric estimates. That the ellipsoid covers the true value with probability at least 1 - alpha, as a measurable event, is a hypothesis. The three bounds hold one by one.	yes
+Theorem 2.6, rank at a finite step and small steps	Section 2.3	GatingSDP.theorem_2_6	PROVED	Part (2) for r_gw = 1 and h to 0, entry by entry. The dependence of h_0 on the norms in the paper is not stated.	yes
+Theorem 2.7, twins with equal densities and different gateway ranks	Section 2.3	GatingSDP.theorem_2_7	PROVED	The covariances are those of two distinct positive rates.	yes
+Corollary 2.8 (1), pooled molecules stay in the cones	Section 2.3	GatingSDP.corollary_2_8_1	PROVED	For finitely many reversible molecules. The covariance in continuous time and for the frames, the cross moments in continuous time, the run sequence for every step h > 0.	yes
+Corollary 2.8 (2), pooling can add rank	Section 2.3	GatingSDP.corollary_2_8_2	PROVED	Two molecules with r_gw = 1 and weights 1/2.	yes
+Theorem 2.9 (1), when a blocker keeps detailed balance	Section 2.4	GatingSDP.theorem_2_9_1	PROVED	For k_on > 0. The condition on the cycle is stated for every path of positive rates.	yes
+Theorem 2.9 (2), shift of the rates, flux and mean open time	Section 2.4	GatingSDP.theorem_2_9_2	PROVED	For k_on > 0 and unblocking rates c pi_i with c > 0. The rates are those of the open dwells. The smallest rate is also the decay rate of the tail.	yes
+Theorem 2.9 (3), gateway rank and covariance of the blocked chain	Section 2.4	GatingSDP.theorem_2_9_3	PROVED	For k_on > 0 and c > 0. The condition for a vanishing covariance is necessary and sufficient. With an example where the rank rises from 1 to 2.	yes
+Remark 2.10, the median can rise	Section 2.4	GatingSDP.remark_2_10	PROVED	For the printed example without a direct transition between the open states. Medians to within 0.000005, exact means.	yes
+Proposition 2.11, entry rate and recording time	Section 2.4	GatingSDP.proposition_2_11_rate	PROVED	For steps h to infinity.	yes
+Proposition 2.11, power and number of pairs of the one-sided test	Section 2.4	GatingSDP.proposition_2_11_design	PROVED	The central limit theorem is a hypothesis. The least number of pairs is for the Gaussian model with delta > 0 and alpha + beta <= 1.	yes
+Definition 2.1 and setup, ranks, definite blocks, flux vectors and flux	Section 2.1	GatingSDP.ReversibleCTMC.def_2_1	PROVED	With the four expressions for J and J > 0.	no
+Definition 2.1, detailed balance is the symmetry of S	Section 2.1	GatingSDP.ReversibleCTMC.def_2_1_balance	PROVED	For every real matrix and every positive vector.	no
+Section 2.1, the stationary distribution is unique	Section 2.1	GatingSDP.ReversibleCTMC.sec_2_1_stationary	PROVED	Among all vectors with sum 1.	no
+Section 2.1, entry distribution and exit rates of open dwells, formulas	Section 2.1	GatingSDP.ReversibleCTMC.sec_2_1_vectors	PROVED		no
+Section 2.1, entry distribution and exit rates of open dwells, for the process	Section 2.1	GatingSDP.ReversibleCTMC.sec_2_1_entry_exit	PROVED	As limits for h to 0.	no
+Theorem 2.3 (4), the norms with the square root of the covariance matrix	Section 2.2	GatingSDP.mahal_eq_norm	PROVED	For a positive definite covariance matrix.	no
+Theorem 2.4 (4), the pooled sampler for pairs of runs	Section 2.3	GatingSDP.ReversibleCTMC.thm_2_4_4_pooled_pairs	PROVED	For caps >= 1 and T > 1 + L_O + L_C.	no
+Corollary 2.8 (1), pooled cross moments at a finite step	Section 2.3	GatingSDP.cor_2_8_1_frames	PROVED	For the matrix formulas of the frames. thm_2_4_3_covariance and thm_2_5_1_covariance give their covariances as those of the process.	no
+Theorem 2.9, occupancies of the blocked chain	Section 2.4	GatingSDP.ReversibleCTMC.thm_2_9_exists	PROVED	For k_on > 0 and c > 0.	no
+Theorem 2.6 (2), dependence of h_0 on the norm of S and the smallest eigenvalue of -S_CC	Section 2.3		NOT-FORMALIZED	Lean has the bounds for h to 0.	no
+Theorem 2.5 (2), an example of a chain without detailed balance that the test finds although its dwell densities are completely monotone	Section 2.3		NOT-FORMALIZED	Lean proves that the certificate is right, not that it finds a given chain.	no
+Corollary 2.8 for infinitely many molecules	Section 2.3		NOT-FORMALIZED	Lean has finitely many.	no
+Corollary 2.8 (2), advice on estimation within molecules and on meta-tests	Section 2.3		NOT-FORMALIZED	Advice on methods, not a theorem.	no
+Sections 3 to 5, numerical methods, simulations and data analysis	Sections 3 to 5		NOT-FORMALIZED	Results of computations and measurements.	no
+Section 6, Open Question 6.1, Conjecture 6.2 and Open Question 6.3	Section 6		NOT-FORMALIZED	Open problems.	no
