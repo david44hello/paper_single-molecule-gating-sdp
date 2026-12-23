@@ -1,0 +1,309 @@
+version: v0.4
+project:
+  name: >-
+    Timing Alone Catches Single Molecules Secretly Burning Energy
+  description: >-
+    Forty-one compared theorems. Thirty-nine state the numbered results of Section 2 of the paper, the other
+    two are the existence of the process and the level of the tests. No published theorem is a hypothesis. A
+    finite irreducible Markov chain with detailed balance has open and closed states, and it has a
+    stationary version with right-continuous paths (this is proved). There is at least one open and one
+    closed state. Dwells are events of its paths. The frames show the state at the multiples of a step h >
+    0, without errors. (2.2) The matrix formulas are the densities of the dwells, as limits of
+    probabilities. Each density is a normalized mixture of decaying exponentials with nonnegative weights,
+    after a truncation at t0 >= 0 the remaining time has a density of this form, the bins have the stated
+    probabilities, and a dual vector that is nonnegative for all rates gives an inequality for them. For
+    bins of equal width this is a condition on a polynomial on [0,1], checked by its values at 0, at 1 and
+    at the roots of its derivative in (0,1), or by Bernstein coefficients. (2.3) At every step the
+    transition matrix is stochastic, reversible and positive, and its symmetric form and its blocks obey the
+    stated matrix inequalities. An open run has a mixture of geometric laws, and its sequence, given a
+    length of at least n0 >= 1, satisfies the Hausdorff matrix inequalities of every order. These
+    characterize the truncated moments of finite measures on [0,1], and the cone is larger than the set of
+    sequences of chains. For observed moments of orders at most d and a positive definite covariance matrix
+    the distance from an estimate to the cone is a convex program, attained if m_0 is observed or has an
+    upper bound R >= 0, and not always otherwise, and a distance above z >= 0 gives a separating polynomial.
+    (2.4) The joint density of an open, a closed and an open dwell is the stated one. For probe rates >= 0
+    the covariance of two successive open dwells is positive semidefinite with rank at most the gateway rank
+    minus one, also with a cutoff t0 >= 0 and given that both dwells are at least t0. For the frames the
+    covariance of masked probes z^(n-n0), n0 >= 1, 0 < z <= 1, of two successive open runs is positive
+    semidefinite with rank at most the rank of P_OC minus one. In recordings of T frames and for caps L_O,
+    L_C >= 1 the box event at entries with t_start + 2 L_O + L_C < T is decided inside the recording, the
+    covariance given the box obeys the same bound, for T > 1 + 2 L_O + L_C the ratios of expected totals
+    over the kept entries give it, and the box means are symmetric. For one open and one closed state and
+    six frames, taking all complete triples gives a negative covariance for a probe in (0,1). (2.5) The
+    joint densities of the other pairs and of closed, open, closed. The cross covariance is symmetric under
+    exchange and has rank at most the gateway rank minus one, in the frames the rank of P_OC minus one.
+    Gateway rank one makes all these covariances zero in continuous time, and a cycle with four states shows
+    that the converse fails. For a positive definite covariance matrix and a symmetric estimate the distance
+    to the positive semidefinite cone is attained, and a distance above z >= 0 gives a dual matrix. A
+    compression by k >= 1 orthonormal columns that is positive definite on the whole ellipsoid bounds the
+    rank from below. So it bounds the gateway rank if the ellipsoid contains the covariance in continuous
+    time, and the rank of P_OC if it contains that of the frames. For two orthonormal columns a sweep over
+    one angle decides whether the compression is positive definite there. If z >= 0, all estimated
+    covariance matrices are positive definite, the estimates are symmetric, and the ellipsoid covers the
+    true value with probability at least 1 - alpha (a hypothesis, as a measurable event), each of the three
+    tests errs with probability at most alpha. (2.6) At every step one plus the rank of the covariance is at
+    most the rank of P_OC, and for gateway rank one the covariance is O(h^4) for probes exp(-s h) with s > 0
+    and O(h^6) for fixed probes in (0,1), as h tends to 0. (2.7) Two explicit chains have the same dwell
+    densities and gateway ranks one and two. For two distinct positive probe rates the covariance is zero
+    for the first chain and has rank one for the second. (2.8) For finitely many reversible molecules with
+    nonnegative weights of sum 1 the pooled covariance, cross moments and run sequence stay in the cones,
+    but pooling can add rank. (2.9) A blocker with k_on > 0 keeps detailed balance exactly if the
+    unblocking rates are a positive multiple of the open occupancies. Then all decay rates of the open
+    dwells rise by k_on, the flux and the mean open time are the stated ones, the mean falls strictly, the
+    gateway rank rises by at most one, and the covariance vanishes for all probes exactly if all open
+    states have the same closing rate before the block. (2.10) In an explicit example the blocker raises
+    the median open time. (2.11) For long steps the entry rate of open runs is of the exact order 1/h. If
+    the test statistic W_N obeys a central limit theorem with the centers sqrt(N) delta_N, which is a
+    hypothesis, and these centers converge, the power of the one-sided Gaussian test has the stated limit,
+    and in the Gaussian model with delta > 0 and alpha + beta <= 1 the least number of pairs is the stated
+    one.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math.PR, q-bio.QM, math.OC]
+  msc2020: [60J27, 60J28, 44A60, 92C40, 90C22]
+sources:
+- title: "Timing Alone Catches Single Molecules Secretly Burning Energy"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25328481
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25328481
+  relationship: formalizes
+  note: >-
+    Preprint, first version December 17, 2026. The formalization covers Section 2. Not covered are the numerical
+    methods, simulations and data analyses of Sections 3 to 5 and the open problems of Section 6.
+prover:
+  name: Lean
+  version: v4.35.0
+dependencies:
+- name: mathlib
+  version: v4.35.0
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+summary:
+  title: >-
+    Timing Alone Catches Single Molecules Secretly Burning Energy
+  abstract: >-
+    Machine-checked proofs of the mathematical section of a paper on what the dwell times of a single
+    molecule can prove about equilibrium. For every finite irreducible Markov chain with detailed balance,
+    whose states are seen only as open or closed, the statistics of the dwell times lie in explicit convex
+    cones: mixtures of exponentials for one dwell, the truncated Hausdorff moment cone for runs of frames at
+    any step, and the positive semidefinite cone for the covariance of two successive open dwells, with a
+    bound on its rank. The theorems speak about a stationary process with right-continuous paths, whose
+    existence is proved, and the matrix formulas for the densities of its dwells and for the laws and
+    covariances of its runs are derived from it. In continuous time the covariances are integrals against
+    the densities. The truncated Hausdorff moment theorem and the duality of the two programs over
+    confidence ellipsoids are proved as well. Further theorems treat recordings of fixed length, pooled
+    molecules, two chains that one dwell cannot tell apart, a blocker of the open channel, and the design of
+    a recording. The coverage of the confidence ellipsoids and a central limit theorem for the test
+    statistic are hypotheses.
+status:
+  scope: >-
+    39 of the 41 compared theorems state the numbered results of Section 2: Theorems 2.2 to 2.7 and 2.9,
+    Corollary 2.8, Remark 2.10 and Proposition 2.11. The other two are the existence of the process and the
+    level of the tests, which is added. Some claims of the setup are proved in the library and not compared.
+    The coverage of the ellipsoids and the central limit theorem are hypotheses. Theorem 2.6 (2) is stated
+    for h to 0, without the dependence of h_0, Corollary 2.8 for finitely many molecules, and Theorem 2.5
+    (2) without an example of a driven chain. Sections 3 to 5 are computations and data analyses, and
+    Section 6 has open problems. CLAIM_MAP.tsv and WHAT_TO_READ.md give the details.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: [Claude, Gemini, ChatGPT]
+    tool_setup: "Written with the help of AI: Claude, Gemini and ChatGPT wrote the Lean files."
+fidelity:
+  divergences: >-
+    The paper takes the dwell densities from the theory of aggregated Markov chains. Lean defines them by
+    the printed matrix formulas and proves that they are limits of probabilities of the process, given an
+    opening in a short window. The process is observed from time 0 on. The paper cites the truncated
+    Hausdorff moment theorem, and Lean proves it. The symmetry of the cross moments is proved from the
+    symmetry of the generator, not from the reversal of paths. The estimate of a covariance matrix is
+    symmetric by hypothesis. The tail bin of Theorem 2.2 (3) starts at t_0 + K Delta, where the paper prints
+    K Delta. In Theorem 2.9 (3) the condition for a vanishing covariance is also shown to be necessary.
+review:
+  status: agent-reviewed
+  reviewers: [Claude]
+  notes: "Claude compared each Lean statement in this entry with the paper. Lean's kernel and lake comparator checked the proofs."
+alignment:
+  namespace: GatingSDP
+  statements:
+  - source: "Section 2.1, the stationary process exists."
+    lean: GatingSDP.process_exists
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.2, the dwell densities are those of the process."
+    lean: GatingSDP.theorem_2_2_density
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.2 (1), completely monotone mixture."
+    lean: GatingSDP.theorem_2_2_1
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.2 (2), (3), left truncation and bin probabilities."
+    lean: GatingSDP.theorem_2_2_2
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.2 (3), dual certificate and the polynomial for bins of equal width."
+    lean: GatingSDP.theorem_2_2_3
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.2 (3), check of the polynomial without a grid."
+    lean: GatingSDP.theorem_2_2_3_check
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.3 (1), the matrices P and M of the frames."
+    lean: GatingSDP.theorem_2_3_1
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.3 (2), law of an open run of frames."
+    lean: GatingSDP.theorem_2_3_2
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.3 (3), the run sequence lies in the moment cone."
+    lean: GatingSDP.theorem_2_3_3_chain
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.3 (3), truncated Hausdorff moment theorem."
+    lean: GatingSDP.theorem_2_3_3
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.3 (3) and its proof, boundary example and need for the localizing matrix."
+    lean: GatingSDP.theorem_2_3_3_outer
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.3 (4), the program over the moment cone."
+    lean: GatingSDP.theorem_2_3_4_program
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.3 (4), duality and the separating polynomial."
+    lean: GatingSDP.theorem_2_3_4_duality
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.4, joint density of an open, a closed and an open dwell."
+    lean: GatingSDP.theorem_2_4_density
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.4 (1), (2), covariance of two successive open dwells, with masking."
+    lean: GatingSDP.theorem_2_4_1
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.4 (2), joint conditioning."
+    lean: GatingSDP.theorem_2_4_2
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.4 (3), covariance of two successive open runs of frames."
+    lean: GatingSDP.theorem_2_4_3
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.4 (4), the box is decided inside the recording."
+    lean: GatingSDP.theorem_2_4_4_observed
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.4 (4), covariance in the box."
+    lean: GatingSDP.theorem_2_4_4_box
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.4 (4), the pooled sampler of a recording."
+    lean: GatingSDP.theorem_2_4_4_pooled
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.4 (4), symmetry of the box means."
+    lean: GatingSDP.theorem_2_4_4_symm
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.4 (4), all complete triples instead of the box, an example with a negative covariance."
+    lean: GatingSDP.theorem_2_4_4_naive
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.5 (1), the other joint densities."
+    lean: GatingSDP.theorem_2_5_density
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.5 (1), symmetry, rank and one-way implications in continuous time."
+    lean: GatingSDP.theorem_2_5_1
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.5 (1), symmetry and rank for the frames."
+    lean: GatingSDP.theorem_2_5_1_frames
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.5 (1), the converse fails for the 4-state cycle."
+    lean: GatingSDP.theorem_2_5_1_cycle
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.5 (2), program over positive semidefinite matrices and dual witness."
+    lean: GatingSDP.theorem_2_5_2
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.5 (3), compression over the whole ellipsoid."
+    lean: GatingSDP.theorem_2_5_3
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.5 (3), lower bound for the gateway rank."
+    lean: GatingSDP.theorem_2_5_3_gateway
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.5 (3), angle sweep for k = 2."
+    lean: GatingSDP.theorem_2_5_3_sweep
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorems 2.3 (4) and 2.5 (2), (3), level of the tests (added)."
+    lean: GatingSDP.tests_level
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.6, rank at a finite step and small steps."
+    lean: GatingSDP.theorem_2_6
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.7, twins with equal densities and different gateway ranks."
+    lean: GatingSDP.theorem_2_7
+    module: RegistryChallenge
+    status: proved
+  - source: "Corollary 2.8 (1), pooled molecules stay in the cones."
+    lean: GatingSDP.corollary_2_8_1
+    module: RegistryChallenge
+    status: proved
+  - source: "Corollary 2.8 (2), pooling can add rank."
+    lean: GatingSDP.corollary_2_8_2
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.9 (1), when a blocker keeps detailed balance."
+    lean: GatingSDP.theorem_2_9_1
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.9 (2), shift of the rates of the open dwells, flux and mean open time."
+    lean: GatingSDP.theorem_2_9_2
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem 2.9 (3), gateway rank and covariance of the blocked chain."
+    lean: GatingSDP.theorem_2_9_3
+    module: RegistryChallenge
+    status: proved
+  - source: "Remark 2.10, the median can rise."
+    lean: GatingSDP.remark_2_10
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition 2.11, entry rate and recording time."
+    lean: GatingSDP.proposition_2_11_rate
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition 2.11, power and number of pairs of the one-sided test."
+    lean: GatingSDP.proposition_2_11_design
+    module: RegistryChallenge
+    status: proved
