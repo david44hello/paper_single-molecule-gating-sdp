@@ -329,10 +329,10 @@ theorem theorem_2_4_4_symm (X : ReversibleCTMC O C) {Pr : Measure Ω} {ξ : ℝ 
         ∂Pr[|{ω | BoxOCO (frames ξ h ω) s LO LC}] :=
   ReversibleCTMC.thm_2_4_4_box_symm_proof X hξ h hh s s' LO LC hLO hLC f g
 
-/-- **Theorem 2.4(4)**, all complete triples instead of the box, for a probe `0 < z < 1`. For every
-chain with one open and one closed state and a recording of six frames, the covariance from the
-expected totals over all complete triples is `−a² (1 − z)²/(2 + 2a + b)² < 0`, where `a`, `b` are
-the probabilities to stay open and to stay closed for one step. -/
+/-- **Theorem 2.4(4)**, all complete triples instead of the box, for the probe `z^(n-1)` with `0 < z
+< 1`. For every chain with one open and one closed state and a recording of six frames, the
+covariance from the expected totals over all complete triples is `−a² (1 − z)²/(2 + 2a + b)² < 0`,
+where `a`, `b` are the probabilities to stay open and to stay closed for one step. -/
 theorem theorem_2_4_4_naive (X : ReversibleCTMC (Fin 1) (Fin 1)) {Pr : Measure Ω}
     {ξ : ℝ → Ω → Fin 1 ⊕ Fin 1} (hξ : X.IsStationaryChain Pr ξ) (h : ℝ) (hh : 0 < h) (z : ℝ)
     (hz : 0 < z) (hz1 : z < 1) :

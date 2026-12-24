@@ -1,17 +1,3 @@
-<!-- LIVE-LINKS-START -->
-**Checked by two separate proof checkers: Lean 4 and nanoda. Statements compared with Comparator.**
-
-The formalized main theorems are proved using only Lean's three standard axioms, with no external results assumed (scope exceptions listed below).
-
-| Check | What it tells the reader | Result |
-|---|---|---|
-| Lean 4 | every step of the proofs is correct | passed |
-| nanoda | a second proof checker, written independently, agrees with Lean | passed |
-| Comparator | the theorems that are proved are exactly the ones we state | passed |
-
-Blog & proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_single-molecule-gating-sdp/
-<!-- LIVE-LINKS-END -->
-
 # Lean 4 formalization: Timing Alone Catches Single Molecules Secretly Burning Energy
 
 This folder proves the numbered results of Section 2 of the paper: Theorems 2.2 to 2.7 and 2.9, Corollary 2.8, Remark 2.10 and Proposition 2.11. Four details are left out, see below.

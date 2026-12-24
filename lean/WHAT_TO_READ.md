@@ -76,7 +76,7 @@ The files `MainCones`, `MainCovariance`, `MainReversal`, `MainMore` and `MainBlo
 - **Theorem 2.4 (4).** The caps are at least 1.
 - **Theorem 2.9.** The factor $c$ of the unblocking rates is positive. In part (3) the condition for a vanishing covariance is necessary, too.
 - **Remark 2.10.** The two open states have no direct transition.
-- **Proposition 2.11.** The least number of pairs is for the Gaussian model with $\alpha+\beta\le1$.
+- **Proposition 2.11.** The central limit theorem in the hypothesis is $W_N-\sqrt N\,\delta_N\to N(0,1)$. The least number of pairs, for power at least $1-\beta$, is for the Gaussian model $N(\sqrt N\,\delta,1)$ with $\delta>0$ and $\alpha+\beta\le1$.
 
 Footnote 2 in version 1 of the paper describes the first release of the Lean files. That release started from the matrix formulas. This one also has the process, the moment theorem, the recordings of fixed length, the duality and the statistics of Proposition 2.11.
 

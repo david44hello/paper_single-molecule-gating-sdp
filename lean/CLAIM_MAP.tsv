@@ -39,7 +39,7 @@ Theorem 2.9 (2), shift of the rates, flux and mean open time	Section 2.4	GatingS
 Theorem 2.9 (3), gateway rank and covariance of the blocked chain	Section 2.4	GatingSDP.theorem_2_9_3	PROVED	For k_on > 0 and c > 0. The condition for a vanishing covariance is necessary and sufficient. With an example where the rank rises from 1 to 2.	yes
 Remark 2.10, the median can rise	Section 2.4	GatingSDP.remark_2_10	PROVED	For the printed example without a direct transition between the open states. Medians to within 0.000005, exact means.	yes
 Proposition 2.11, entry rate and recording time	Section 2.4	GatingSDP.proposition_2_11_rate	PROVED	For steps h to infinity.	yes
-Proposition 2.11, power and number of pairs of the one-sided test	Section 2.4	GatingSDP.proposition_2_11_design	PROVED	The central limit theorem is a hypothesis. The least number of pairs is for the Gaussian model with delta > 0 and alpha + beta <= 1.	yes
+Proposition 2.11, power and number of pairs of the one-sided test	Section 2.4	GatingSDP.proposition_2_11_design	PROVED	The central limit theorem W_N - sqrt(N) delta_N -> N(0, 1) is a hypothesis. The least number of pairs, for power at least 1 - beta, is for the Gaussian model N(sqrt(N) delta, 1) with delta > 0 and alpha + beta <= 1.	yes
 Definition 2.1 and setup, ranks, definite blocks, flux vectors and flux	Section 2.1	GatingSDP.ReversibleCTMC.def_2_1	PROVED	With the four expressions for J and J > 0.	no
 Definition 2.1, detailed balance is the symmetry of S	Section 2.1	GatingSDP.ReversibleCTMC.def_2_1_balance	PROVED	For every real matrix and every positive vector.	no
 Section 2.1, the stationary distribution is unique	Section 2.1	GatingSDP.ReversibleCTMC.sec_2_1_stationary	PROVED	Among all vectors with sum 1.	no
