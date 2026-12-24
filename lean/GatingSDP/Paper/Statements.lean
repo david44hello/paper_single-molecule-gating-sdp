@@ -1,7 +1,7 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 module
 
-public import GatingSDP.Defs.Basic
+public import GatingSDP.Defs.Formulas
 public import Mathlib.Analysis.Asymptotics.Defs
 public import GatingSDP.Proofs.Bins
 public import GatingSDP.Proofs.Covariance
@@ -23,14 +23,12 @@ public import GatingSDP.Proofs.Blocker
 public import GatingSDP.Proofs.SmallEstimate
 
 /-!
-# Statements: the mathematical results of Section 2
+# Section 2 for the matrix formulas
 
-One theorem per formalized claim, named by the paper's printed numbering (Definition 2.1,
-Theorems 2.2–2.7 and 2.9, Corollary 2.8, Proposition 2.11); selected conclusions only, as listed in
-the claim map. Dwell-time objects are the closed-form matrix expressions of `GatingSDP.Defs.Basic`.
-The Laplace-transform rows tie the continuous-time open means and open–closed–open Gram matrices
-(including masking) to integrals of the densities; discrete moments, cross moments, and the joint
-and box conditioning start from the displayed formulas.
+Steps on the way to `GatingSDP.Paper.Theorems`, named by the numbers of the paper. The theorems of
+this file are about the matrix formulas of `GatingSDP.Defs.Model` and `GatingSDP.Defs.Formulas`. That
+these formulas are the probabilities, means and covariances of the chain is proved in
+`GatingSDP.Paper.Process` and `GatingSDP.Paper.Theorems`.
 -/
 
 @[expose] public section

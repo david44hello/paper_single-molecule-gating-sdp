@@ -1,22 +1,22 @@
-# Lean proofs: semidefinite dwell-time cones for reversible gating chains
+# Lean 4 formalization: Timing Alone Catches Single Molecules Secretly Burning Energy
 
-The paper's link is on the [front page of this repository](https://github.com/david44hello/paper_single-molecule-gating-sdp).
+This folder proves the numbered results of Section 2 of the paper: Theorems 2.2 to 2.7 and 2.9, Corollary 2.8, Remark 2.10 and Proposition 2.11. Four details are left out, see below.
 
-The paper's results in Section 2 are statements about the dwell times of a finite, irreducible, reversible continuous-time Markov chain whose states are split into open and closed states. Lean's mathematical library (Mathlib) has no theory of the trajectories of such chains, so the dwell-time densities and run probabilities are defined here by the closed-form matrix formulas printed in the paper. From these, this folder proves in Lean 4, with Mathlib: Definition 2.1's identities, the normalized exponential mixtures and necessary sampled Hausdorff moment inequalities of Theorems 2.2 and 2.3, the covariance cones and gateway-rank bounds of Theorems 2.4–2.6 (including the small-step bound), the explicit rational twins of Theorem 2.7, Corollary 2.8 on pooled molecules, the pore-blocker law of Theorem 2.9, and the flux limit of Proposition 2.11. They are proved from Lean's three standard axioms, with no other axiom, no cited result and no computer check assumed.
+- **About the process.** The theorems about the channel speak about a stationary reversible Markov chain with right-continuous paths, which exists. Dwells and runs of frames are events of its paths.
+- **No hypothesis from the literature.** The truncated Hausdorff moment theorem, the existence of the process and the duality of the convex programs are proved here.
+- **Hypotheses about statistics:** the coverage of the confidence ellipsoid in `tests_level`, and a central limit theorem in `proposition_2_11_design`.
+- **Not covered:** the numerical methods, simulations and data analyses of Sections 3 to 5, and the open problems of Section 6. Of Section 2: how $h_0$ depends on the chain in Theorem 2.6 (2), an example of a driven chain for Theorem 2.5 (2), and Corollary 2.8 for infinitely many molecules and for general event-selection rules.
 
-What is proved, and what is outside the formalization: [WHAT_TO_READ.md](WHAT_TO_READ.md).
+All proofs use only Lean's three standard axioms. The one file with open proofs is `RegistryChallenge.lean`. It states the 41 compared theorems for an independent check with `lake comparator`. Start with [WHAT_TO_READ.md](WHAT_TO_READ.md). The scope of each statement is in `CLAIM_MAP.tsv` and [AUDIT_NOTES.md](AUDIT_NOTES.md).
 
-## How to verify
+## How to check it
 
-1. Install Lean's toolchain manager `elan`: <https://lean-lang.org/install/>.
-2. In this folder, run
+Install Lean 4 with `elan` and run, in this folder:
 
-       bash scripts/check.sh
+```bash
+./scripts/check.sh
+```
 
-   It fetches the compiled Mathlib library, builds every proof, checks the hashes of the frozen statement files, and compares the axioms that Lean reports for each theorem with [AUDIT.md](AUDIT.md). It ends with these lines:
+The script scans the sources, builds the library and `RegistrySolution`, and compares the axiom reports of the declarations in `CLAIM_MAP.tsv` with `AUDIT.md`. It does not build `RegistryChallenge`. The comparator checks that file separately.
 
-       Audited 40 distinct declarations across 40 mapped rows (13 unmapped).
-       PASS Published AUDIT.md matches the permitted axiom reports.
-       PASS Build, source scan and mapped declaration audit.
-
-Copyright (C) Dave Goel 2026–now. Licensed under the Apache License 2.0; see [LICENSE](../LICENSE).
+Copyright (C) Dave Goel 2026–now. Licensed under the Apache License 2.0; see `../LICENSE`.

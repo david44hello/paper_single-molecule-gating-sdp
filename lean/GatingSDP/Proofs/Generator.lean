@@ -1,7 +1,7 @@
 -- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
 module
 
-public import GatingSDP.Defs.Basic
+public import GatingSDP.Defs.Formulas
 public import Mathlib.Algebra.Order.Star.Real
 public import Mathlib.Tactic.FieldSimp
 public import Mathlib.Tactic.Ring
